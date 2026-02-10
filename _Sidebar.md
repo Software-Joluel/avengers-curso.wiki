@@ -1,3 +1,3 @@
-# Head
+# [home](home)
 ## Body
 ### Footer
